@@ -21,9 +21,10 @@ The repository contains:
 ### 3. Simulation Modeling (FlexSim)
 
 - The repository includes **two files** containing two models 港口-原始模型As-Is24-5.5.fsm and 港口-优化模型To-Be24.5.5.fsm.
-- The FlexSim installer is also included; please install version 2024.2.2.
+- The FlexSim installer is also included; please install a program use this link:https://drive.google.com/file/d/130fdZb_tufir3t5gGpZbAdGTcpzi7JxT/view?usp=share_link.
 
 **Running the model:**
-1. Open the file in FlexSim.
+1. Open the files with models in FlexSim.
 2. Click the **Play** (▷) button in the top-left corner.
 3. Click **Pause** to stop the simulation.
+4. To speed up the model, you can drag the slider at the top of the panel to the right.
